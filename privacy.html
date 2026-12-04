@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Datenschutz – Parto Projects</title>
+<link rel="icon" href="favicon.svg">
+<style>
+  :root { --ink: #17201E; --text: #3A4643; --muted: #6B7774; --line: #E3E8E7; --accent: #3E7052; --page: #F2F4F3; --card: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #EEF2F1; --text: #C9D2D0; --muted: #93A09D; --line: #2A3331; --accent: #8DBF9E; --page: #111716; --card: #182120; } }
+  body { margin: 0; background: var(--page); color: var(--text); font: 15px/1.6 Inter, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 28px 28px 12px; margin-bottom: 24px; }
+  h1 { color: var(--ink); font-size: 26px; margin: 0 0 4px; } h2 { color: var(--ink); font-size: 17px; margin: 24px 0 6px; }
+  .sub { color: var(--muted); margin: 0 0 8px; } a { color: var(--accent); } nav { margin-bottom: 16px; } nav a { margin-right: 14px; }
+  ul { padding-left: 20px; } li { margin: 3px 0; }
+  .brand { display: block; margin: 0 0 20px; } .brand img { height: 56px; width: auto; display: block; }
+</style>
+</head>
+<body><main>
+<a class="brand" href="./"><picture><source srcset="logo-dark.svg" media="(prefers-color-scheme: dark)"><img src="logo.svg" alt="Parto Projects" height="56"></picture></a>
+<nav><a href="#de">Deutsch</a><a href="#en">English</a><a href="impressum.html">Impressum</a><a href="./">Parto Projects</a></nav>
+
+<div class="card" id="de">
+<h1>Datenschutzerklärung</h1>
+<p class="sub">Parto Projects · Stand: Dezember 2026</p>
+
+<h2>Verantwortlich</h2>
+<p>Parto GmbH, Hörnesgasse 9/1, 1030 Wien, Österreich · E-Mail: <a href="mailto:office@parto.at">office@parto.at</a></p>
+
+<h2>Wer wofür verantwortlich ist</h2>
+<p>Für Ihr Benutzerkonto, die Registrierung eines Unternehmens, Lizenz und Abrechnung sowie den Support ist die Parto GmbH Verantwortliche. Für die Inhalte, die ein Unternehmen in Parto Projects erfasst (Mitarbeiter, Kunden, Kontakte, Stunden, Rechnungen …), ist das jeweilige Unternehmen Verantwortlicher; Parto GmbH verarbeitet diese Daten nur in dessen Auftrag und nach dessen Weisung (Auftragsverarbeitungsvertrag nach Art. 28 DSGVO). Fragen zu diesen Inhalten richten Sie bitte zuerst an das Unternehmen, für das Sie arbeiten oder dessen Kunde Sie sind.</p>
+
+<h2>Was die App verarbeitet</h2>
+<ul>
+  <li><b>Konto:</b> E-Mail-Adresse, Name, Ansprechname, Passwort (nur als Hash gespeichert), zweiter Anmeldefaktor, Rollen im Unternehmen.</li>
+  <li><b>Inhalte, die Sie und Ihr Unternehmen erfassen:</b> Kunden und Kontakte, Projekte, Pläne, Stunden, Angebote, Bestellungen, Rechnungen, Zahlungen, Reisekosten samt Belegen, Notizen, Kommentare.</li>
+  <li><b>Kalender (nur wenn Sie ihn verbinden):</b> Termine aus Outlook (Microsoft-Anmeldung bleibt auf Ihrem Gerät) bzw. einem Kalender-Abo werden gelesen, um Stunden vorzuschlagen. Termine werden nicht verändert.</li>
+  <li><b>Diktierte Notizen (Android):</b> Die Spracherkennung läuft auf dem Gerät; Audio wird nicht gespeichert und nicht an Parto übertragen.</li>
+  <li><b>Belege scannen:</b> Texterkennung auf dem Gerät. Nur wenn ein Administrator Ihres Unternehmens die Cloud-Erkennung einschaltet, wird der Beleg an Microsoft Azure (Region Westeuropa) zur Auslesung geschickt und dort nicht gespeichert.</li>
+  <li><b>Kundenseiten:</b> Kontakte, denen Ihr Unternehmen eine Kundenseite freigibt, melden sich mit einem E-Mail-Code an; gespeichert werden E-Mail-Adresse, Zeitpunkt der Anmeldung sowie Kommentare und Freigaben, die sie dort abgeben.</li>
+  <li><b>Technisch:</b> Zeitpunkte der Synchronisation, Fehlermeldungen, ein Änderungsprotokoll (wer hat wann was geändert) und Protokolle versendeter Dokumente. Keine Werbung, kein Tracking, keine Analyse-Dienste, keine Cookies außer der für die Anmeldung nötigen Speicherung im Browser.</li>
+</ul>
+
+<h2>Wo die Daten liegen und wer sie verarbeitet</h2>
+<p>Ohne Cloud bleiben alle Daten auf Ihrem Gerät. Mit Cloud werden sie verschlüsselt übertragen und bei folgenden Auftragsverarbeitern gespeichert bzw. verarbeitet:</p>
+<ul>
+  <li><b>Supabase</b> (Datenbank, Anmeldung, Funktionen) – Server in London (Vereinigtes Königreich; Angemessenheitsbeschluss der EU-Kommission, Art. 45 DSGVO).</li>
+  <li><b>GitHub</b> (Auslieferung der Web-Version, automatische Abläufe wie Sicherungen und geplante Berichte).</li>
+  <li><b>Hetzner</b> (verschlüsselte Sicherungskopien, Deutschland/Finnland): tägliche Kopien 30 Tage, monatliche 12 Monate.</li>
+  <li><b>Mailserver der Parto GmbH</b> (Einladungen, Codes, Benachrichtigungen, von Ihnen versendete Dokumente).</li>
+  <li><b>Microsoft Azure</b> (nur Cloud-Belegerkennung, wenn eingeschaltet; Westeuropa).</li>
+</ul>
+<p>Nur wenn Sie oder Ihr Unternehmen die jeweilige Funktion nutzen, werden Daten an weitere Stellen übermittelt, die dafür selbst verantwortlich sind: Rechnungsempfänger bzw. deren Einkaufsplattformen (cXML, z. B. Coupa oder SAP Ariba), das Peppol-Netz über Recommand (Belgien), e-Rechnung.gv.at des Bundes, die UID-Prüfung von BMF/FinanzOnline bzw. VIES der EU-Kommission, die Wechselkurse der Europäischen Zentralbank (ohne personenbezogene Daten) sowie beim Suchen eines Firmenlogos die Website des Kunden und der Favicon-Dienst von Google (nur der Domainname).</p>
+<p>Supabase, GitHub und Microsoft sind Unternehmen mit Sitz in den USA, ein Zugriff von dort ist daher nicht ausgeschlossen. Diese Übermittlung ist durch Auftragsverarbeitungsverträge mit EU-Standardvertragsklauseln (Art. 46 DSGVO) bzw. das EU-US Data Privacy Framework (Art. 45 DSGVO) abgesichert.</p>
+
+<h2>Zweck und Rechtsgrundlage</h2>
+<ul>
+  <li>Bereitstellung der App, Konto, Zusammenarbeit im Team: Vertrag (Art. 6 Abs. 1 lit. b DSGVO).</li>
+  <li>Lizenzverrechnung, Aufbewahrung von Rechnungen: gesetzliche Pflicht (Art. 6 Abs. 1 lit. c DSGVO, § 132 BAO).</li>
+  <li>Sicherheit, Änderungsprotokoll, Sicherungskopien, Missbrauchsabwehr: berechtigtes Interesse an einem sicheren Betrieb (Art. 6 Abs. 1 lit. f DSGVO).</li>
+  <li>Inhalte der Unternehmen: im Auftrag des Unternehmens (Art. 28 DSGVO); dessen Rechtsgrundlage gilt.</li>
+</ul>
+
+<h2>Zugriff durch Parto</h2>
+<p>Mitarbeiter der Parto GmbH sehen die Daten eines Unternehmens nur in einem Supportfall und nur mit schriftlicher Zustimmung des Unternehmens. Jeder solche Zugriff wird protokolliert; die Administratoren des Unternehmens sehen das Protokoll in der App unter Einstellungen › Datensicherheit.</p>
+
+<h2>Speicherdauer und Löschen</h2>
+<p>Daten bleiben gespeichert, solange das Konto bzw. das Unternehmen besteht. Sie können Ihr Konto jederzeit selbst löschen: in der App unter <b>Mein Profil › Konto › Konto löschen</b> (Handy-App: <b>Konto</b>) – <a href="delete-account.html">so geht's</a>. Wird ein Unternehmen geschlossen, werden seine Daten nach Ablauf der Frist zum Exportieren gelöscht; aus den Sicherungskopien verschwinden sie spätestens nach 12 Monaten. Buchhaltungsrelevante Daten (z. B. Rechnungen) bewahrt das jeweilige Unternehmen nach den gesetzlichen Fristen auf.</p>
+
+<h2>Ihre Rechte</h2>
+<p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit (Excel-Export in der App) und Widerspruch. Wenden Sie sich dazu an die oben genannte Adresse. Beschwerden können Sie bei der Österreichischen Datenschutzbehörde (dsb.gv.at) einbringen.</p>
+</div>
+
+<div class="card" id="en">
+<h1>Privacy policy</h1>
+<p class="sub">Parto Projects · December 2026</p>
+
+<h2>Controller</h2>
+<p>Parto GmbH, Hörnesgasse 9/1, 1030 Wien, Austria · E-mail: <a href="mailto:office@parto.at">office@parto.at</a></p>
+
+<h2>Who is responsible for what</h2>
+<p>Parto GmbH is the controller for your user account, the registration of a company, licence and billing, and support. For the content a company records in Parto Projects (employees, customers, contacts, hours, invoices …) that company is the controller; Parto GmbH processes this data only on its behalf and on its instructions (data processing agreement under Art. 28 GDPR). Please address questions about that content to the company you work for or are a customer of first.</p>
+
+<h2>What the app processes</h2>
+<ul>
+  <li><b>Account:</b> e-mail address, name, call name, password (stored only as a hash), second sign-in factor, roles in the company.</li>
+  <li><b>Content you and your company record:</b> customers and contacts, projects, plans, hours, offers, orders, invoices, payments, expenses including receipts, notes, comments.</li>
+  <li><b>Calendar (only if you connect it):</b> appointments from Outlook (the Microsoft sign-in stays on your device) or a calendar subscription are read to suggest hours. Appointments are never changed.</li>
+  <li><b>Dictated notes (Android):</b> speech recognition runs on the device; audio is neither stored nor sent to Parto.</li>
+  <li><b>Receipt scanning:</b> text recognition on the device. Only if an administrator of your company turns on cloud recognition is the receipt sent to Microsoft Azure (West Europe region) to be read; it is not stored there.</li>
+  <li><b>Customer pages:</b> contacts to whom your company shares a customer page sign in with an e-mail code; their e-mail address, sign-in time and the comments and approvals they give there are stored.</li>
+  <li><b>Technical:</b> sync times, error messages, a change log (who changed what and when) and logs of documents sent. No advertising, no tracking, no analytics services, no cookies other than the browser storage needed for signing in.</li>
+</ul>
+
+<h2>Where the data is stored and who processes it</h2>
+<p>Without the cloud, all data stays on your device. With the cloud it is transferred encrypted and stored or processed by these processors:</p>
+<ul>
+  <li><b>Supabase</b> (database, sign-in, functions) – servers in London (United Kingdom; adequacy decision of the European Commission, Art. 45 GDPR).</li>
+  <li><b>GitHub</b> (serving the web version, automated jobs such as backups and scheduled reports).</li>
+  <li><b>Hetzner</b> (encrypted backup copies, Germany/Finland): daily copies 30 days, monthly copies 12 months.</li>
+  <li><b>Mail server of Parto GmbH</b> (invitations, codes, notifications, documents you send).</li>
+  <li><b>Microsoft Azure</b> (cloud receipt recognition only, if turned on; West Europe).</li>
+</ul>
+<p>Only when you or your company use the respective feature is data passed to further recipients who are responsible for it themselves: invoice recipients and their procurement platforms (cXML, e.g. Coupa or SAP Ariba), the Peppol network via Recommand (Belgium), the Austrian federal e-Rechnung.gv.at, the VAT number check of BMF/FinanzOnline or the EU Commission's VIES, the European Central Bank's exchange rates (no personal data), and, when looking up a company logo, the customer's website and Google's favicon service (domain name only).</p>
+<p>Supabase, GitHub and Microsoft are based in the USA, so access from there cannot be ruled out. This transfer is safeguarded by data processing agreements with EU standard contractual clauses (Art. 46 GDPR) or the EU-US Data Privacy Framework (Art. 45 GDPR).</p>
+
+<h2>Purpose and legal basis</h2>
+<ul>
+  <li>Providing the app, the account and teamwork: contract (Art. 6(1)(b) GDPR).</li>
+  <li>Licence billing, keeping invoices: legal obligation (Art. 6(1)(c) GDPR, § 132 BAO).</li>
+  <li>Security, change log, backups, preventing abuse: legitimate interest in secure operation (Art. 6(1)(f) GDPR).</li>
+  <li>Companies' content: on the company's behalf (Art. 28 GDPR); the company's legal basis applies.</li>
+</ul>
+
+<h2>Access by Parto</h2>
+<p>Staff of Parto GmbH look at a company's data only in a support case and only with the company's written consent. Every such access is logged; the company's administrators see the log in the app under Settings › Data security.</p>
+
+<h2>Retention and deletion</h2>
+<p>Data is kept as long as the account or company exists. You can delete your account yourself at any time: in the app under <b>My profile › Account › Delete account</b> (phone app: <b>Account</b>) – <a href="delete-account.html">how it works</a>. When a company is closed, its data is deleted after the export period; it disappears from the backup copies after 12 months at the latest. Data relevant for bookkeeping (e.g. invoices) is kept by the company for the legal periods.</p>
+
+<h2>Your rights</h2>
+<p>You have the right of access, rectification, erasure, restriction, data portability (Excel export in the app) and objection. Contact the address above. You may lodge a complaint with the Austrian Data Protection Authority (dsb.gv.at).</p>
+</div>
+</main></body>
+</html>
